@@ -1,8 +1,6 @@
-# Document Q&A System with RAG
+# SmartDoc Q&A System (Powered by RAG)
 
 A Retrieval-Augmented Generation (RAG) system that enables natural language questioning of uploaded documents.
-
-![RAG System Diagram](assets/rag-system-diagram.png)
 
 ## ✨ Features
 
@@ -26,3 +24,21 @@ A Retrieval-Augmented Generation (RAG) system that enables natural language ques
 ```bash
 git clone https://github.com/your-username/document-qa-rag.git
 cd document-qa-rag
+```
+
+---
+
+##Project Structure
+
+project/
+├── workflows/            # n8n workflow definitions
+│   ├── load-data.json    # Document loading workflow
+│   └── retriever.json    # Question answering workflow
+├── public/               # Frontend assets
+├── src/                  # Source code
+│   ├── api/              # API endpoints
+│   ├── components/       # React components
+│   └── utils/            # Utility functions
+├── config/               # Configuration files
+├── .env.example          # Environment variables template
+└── README.md             # This file
